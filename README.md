@@ -1,7 +1,7 @@
 # Wickfall Server — interface d'administration
 
 Application Unity qui sert de **serveur d'administration** au jeu 2D [Wickfall](https://github.com/riimameddeb-del/Wickfall).
-Projet réalisé pour l'examen du module **Animation 2D avancée** (Licence Informatique et Multimédia, SESAME).
+Projet réalisé dans le cadre du module **Animation 2D avancée** (Licence Informatique et Multimédia, SESAME).
 
 ## Rôle
 
